@@ -1,0 +1,10 @@
+accounts.json
+accounts_backup.json
+accounts*.json
+devices.json
+token_cache.json
+*_token*.json
+.env
+*.bin
+__pycache__/
+*.pyc
